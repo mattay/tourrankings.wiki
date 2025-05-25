@@ -51,3 +51,15 @@ git checkout main
 git pull origin main
 git tag cycle-2-shipped
 git push origin cycle-2-shipped
+```
+
+### Emergency Hotfix Process
+```bash
+# For critical production issues
+git checkout main
+git pull origin main
+git checkout -b hotfix/critical-bug
+# Fix the issue
+git push -u origin hotfix/critical-bug
+# Create PR directly to main (bypass normal cycle flow)
+```
